@@ -1,0 +1,146 @@
+.main-navbar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 50px;
+  background: white;
+  border-bottom: 1px solid #eee;
+  position: fixed;
+  top: 0;
+  height: 100px; 
+  z-index: 3000;
+}
+
+
+.brand {
+  line-height: 1.2;
+  margin-left: 50px;
+}
+
+.brand .snuggle {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.brand .pals {
+  font-size: 32px;
+  font-weight: 700;
+  color:#6E6E6E;
+  margin-left: 8px;
+}
+
+.brand p {
+  font-size: 11px;
+  color: #777;
+  margin-top: 4px;
+  letter-spacing: 1px;
+}
+
+
+.menu {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  margin-left: 100px;
+  padding: 0;
+}
+
+.menu li {
+  font-size: 15px;
+  font-weight: 500;
+  /* margin-left: 70px; */
+  cursor: pointer;
+  position: relative;
+}
+
+/* hover underline effect */
+.menu li::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #e39a6a;
+  transition: 0.3s;
+}
+
+.menu li:hover::after {
+  width: 100%;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+   
+.wishlist {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  margin-left: 400px;
+}
+
+.wishlist img {
+  width: 35px;
+}
+
+.wishlist span {
+  font-size: 14px;
+
+}
+
+
+.cart {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  position: relative;
+   margin-left: 20px;
+}
+
+.cart img {
+  width: 40px;
+}
+
+.cart span {
+  font-size: 14px;
+}
+
+/* cart count bubble */
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: #e39a6a;
+  color: #fff;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+.wishlist-icon {
+  position: relative;
+}
+
+.wishlist-count {
+  position: absolute;
+  top: 13px;
+  right: 170px;
+  background: #e39a6a;
+  color: white;
+  font-size: 12px;
+  width: 19px;
+  height: 25px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

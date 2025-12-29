@@ -1,0 +1,55 @@
+.orders-page {
+  padding: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.orders-title {
+  margin-bottom: 25px;
+}
+
+.orders-container {
+  border: 1px solid #eee;
+}
+
+.order-row {
+  display: grid;
+  grid-template-columns: 3fr 1fr 1fr 1fr;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.order-product {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.order-product img {
+  width: 80px;
+  border-radius: 6px;
+}
+
+.order-price,
+.order-qty,
+.order-subtotal {
+  text-align: center;
+  font-weight: 500;
+}
+
+.order-total-box {
+  margin-top: 25px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #eee;
+  background: #fafafa;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.empty-order {
+  padding: 40px;
+  text-align: center;
+}

@@ -1,0 +1,185 @@
+
+.services-page,
+.service-page {
+  padding: 50px 40px;
+  background: linear-gradient(180deg, #fff6f0, #fff6f0);
+  min-height: 100vh;
+}
+
+.services-title {
+  text-align: center;
+  font-size: 38px;
+  margin-bottom: 40px;
+ 
+}
+
+.services-layout {
+  display: flex;
+  gap: 50px;
+  /* padding: 20px 40px; */
+  align-items: flex-start;
+}
+
+
+.services-left {
+  flex: 2;
+}
+
+.services-cards {
+  display: flex;
+  gap: 30px;
+  /* justify-content: center; */
+   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 20px;
+  width: 400px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: all 0.35s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 25px 45px rgba(227, 154, 106, 0.35);
+}
+
+
+
+.service-card img {
+  width: 100%;
+  border-radius: 15px;
+  height: 200px;
+  object-fit: cover;
+}
+
+
+.service-card img {
+  transition: transform 0.4s ease;
+}
+
+/* Soft glow */
+.service-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(227, 154, 106, 0.12),
+    rgba(255, 240, 230, 0.35)
+  );
+  opacity: 0;
+  transition: 0.35s;
+}
+
+.service-card button,
+.plan-card button {
+  margin-top: 15px;
+  background: linear-gradient(135deg, #e39a6a, #f4b183);
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+
+/* 🌸 Button hover */
+.service-card button {
+  transition: all 0.3s ease;
+}
+
+.service-card:hover button {
+  background: linear-gradient(135deg, #e39a6a, #f2b089);
+  color: #fff;
+  transform: scale(1.05);
+}
+
+
+/* =========================
+   BOOKINGS PANEL (RIGHT SIDE)
+========================= */
+
+.booking-panel {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 26px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+  width: 320px;
+  position: sticky;
+  top: 100px;
+}
+
+/* Title */
+.booking-panel h3 {
+  text-align: center;
+  margin-bottom: 18px;
+  color: #4a2c2a;
+  font-size: 20px;
+}
+
+/* Empty text */
+.booking-panel p {
+  text-align: center;
+  color: #888;
+  font-size: 14px;
+}
+
+/* =========================
+   SINGLE BOOKING CARD
+========================= */
+
+.booking-card {
+  background: linear-gradient(135deg, #fff1ea, #fff);
+  border-radius: 18px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  box-shadow: 0 10px 25px rgba(227, 154, 106, 0.25);
+  transition: all 0.3s ease;
+  border-left: 5px solid #e39a6a;
+}
+
+/* Hover */
+.booking-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 18px 40px rgba(227, 154, 106, 0.35);
+}
+
+/* Text inside card */
+.booking-card p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #4a2c2a;
+}
+
+/* Bold labels */
+.booking-card b {
+  color: #7a3e1d;
+}
+
+
+.booking-time {
+  font-size: 11px;
+  color: #9b6b55;
+}
+
+.cancel-btn {
+  margin-top: 8px;
+  width: 100%;
+  border: none;
+  padding: 6px;
+  border-radius: 20px;
+  background: #ffb4b4;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.cancel-btn:hover {
+  background: #ff8f8f;
+}

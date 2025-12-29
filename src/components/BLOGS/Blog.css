@@ -1,0 +1,143 @@
+.blog-wrapper {
+  display: flex;
+  gap: 40px;
+  padding: 50px 40px 40px; /* 👈 navbar ku space */
+}
+
+
+.blog-left {
+  flex: 3;
+}
+
+.blog-right {
+  flex: 1;
+  position: sticky;
+  top: 600px;
+}
+
+.blog-right ul {
+  /* list-style: none; */
+  padding: 0;
+}
+
+.blog-right li {
+  padding: 10px 0;
+  cursor: pointer;
+  color: #555;
+}
+
+.blog-right li.active {
+  font-weight: bold;
+}
+
+.blog-card img {
+  width: 90%;
+  height: 90%;
+  margin-left: 50px;
+  margin-top: 30px;
+  border-radius: 8px;
+}
+
+.read-more {
+  color: #ff6600;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.blog-details img {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.mid-images {
+  display: flex;
+  gap: 20px;
+}
+
+.mid-images img {
+  width: 48%;
+}
+
+
+
+
+
+.blog-right ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* category item */
+.blog-right li {
+  position: relative;
+  padding: 14px 18px 14px 40px;
+  margin-bottom: 10px;
+  background: #fff;
+  color: #5a4034;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 6px; /* small curve – NOT oval */
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+/* left gradient strip */
+.blog-right li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 6px;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    #f3c1a5,
+    #e39a6a
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* teddy icon */
+.blog-right li::after {
+  content: "🧸";
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* hover */
+.blog-right li:hover {
+  background: linear-gradient(
+    90deg,
+    rgba(227, 154, 106, 0.18),
+    rgba(227, 154, 106, 0.05)
+  );
+  color: #8a4b2a;
+}
+
+/* show strip + teddy */
+.blog-right li:hover::before,
+.blog-right li.active::before {
+  opacity: 1;
+}
+
+.blog-right li:hover::after,
+.blog-right li.active::after {
+  opacity: 1;
+}
+
+/* active category */
+.blog-right li.active {
+  background: linear-gradient(
+    90deg,
+    rgba(227, 154, 106, 0.25),
+    rgba(227, 154, 106, 0.08)
+  );
+  font-weight: 600;
+  color: #6b3a22;
+}
